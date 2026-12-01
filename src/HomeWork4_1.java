@@ -2,10 +2,13 @@ public class HomeWork4_1 {
     static void main(String[] args) {
 
 
-       String sentence = "Your code is: 839204. It expires in 5 min.";
-       String code = sentence.substring(14,20);
-       int num = Integer.parseInt(code);
-       System.out.println("Kod: "+ num);
+       String message = "Your code is: 839204. It expires in 5 min.";
+       int start = message.indexOf(":") + 2;
+       int end = message.indexOf(".", start);
+
+       String code = message.substring(start,end);
+       int Code = Integer.parseInt(code);
+        System.out.println("Kod: " + Code);
 
     }
 }
